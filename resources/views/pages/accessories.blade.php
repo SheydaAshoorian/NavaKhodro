@@ -77,7 +77,7 @@
                     <div class="bg-white rounded-xl border border-slate-200 p-4 hover:shadow-lg transition-shadow group flex flex-col relative">
                         <span class="absolute top-2 right-2 bg-blue-600 text-white text-[10px] font-bold px-2 py-0.5 rounded z-10">جدید</span>
                         <div class="h-48 bg-slate-50 rounded-lg mb-4 overflow-hidden flex items-center justify-center">
-                            <img src="{{asset('images/accessories/stereo.jpg')}}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" alt="سیستم صوتی">
+                            <img src="{{asset('images/stereo.jpg')}}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" alt="سیستم صوتی">
                         </div>
                         <h3 class="text-sm font-bold text-slate-800 mb-2 leading-relaxed line-clamp-2 h-10">سیستم صوتی پایونیر مدل AVH-X8890BT</h3>
                         <div class="text-xs text-slate-400 mb-3">Pioneer</div>
