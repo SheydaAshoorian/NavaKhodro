@@ -26,7 +26,7 @@
             <!-- 3. Fownix NEV -->
             <a href="#" class="group bg-slate-50 hover:bg-white border border-slate-100 hover:border-blue-200 rounded-2xl p-6 flex flex-col items-center justify-center transition-all duration-300 hover:shadow-lg">
                 <div class="h-16 mb-3 flex items-center justify-center w-full">
-                    <img src="{{ asset('images/fonix.new.webp') }}" alt="Fownix NEV" class="max-h-full max-w-full object-contain opacity-60 group-hover:opacity-100 group-hover:scale-110 transition-all duration-300">
+                    <img src="{{ asset('images/fonixnev.jpg') }}" alt="Fownix NEV" class="max-h-full max-w-full object-contain opacity-60 group-hover:opacity-100 group-hover:scale-110 transition-all duration-300">
                 </div>
                 <span class="text-sm font-bold text-slate-600 group-hover:text-blue-600 transition">فونیکس NEV</span>
             </a>
@@ -34,7 +34,7 @@
             <!-- 4. Xtrim -->
             <a href="#" class="group bg-slate-50 hover:bg-white border border-slate-100 hover:border-blue-200 rounded-2xl p-6 flex flex-col items-center justify-center transition-all duration-300 hover:shadow-lg">
                 <div class="h-16 mb-3 flex items-center justify-center w-full">
-                    <img src="{{ asset('images/xtrim.webp') }}" alt="Xtrim" class="max-h-full max-w-full object-contain opacity-60 group-hover:opacity-100 group-hover:scale-110 transition-all duration-300">
+                    <img src="{{ asset('images/xtrim.jpg') }}" alt="Xtrim" class="max-h-full max-w-full object-contain opacity-60 group-hover:opacity-100 group-hover:scale-110 transition-all duration-300">
                 </div>
                 <span class="text-sm font-bold text-slate-600 group-hover:text-blue-600 transition">اکستریم</span>
             </a>
@@ -122,7 +122,7 @@
             <!-- 15. Tigard Motor (عکسی برای این برند در پوشه نیست، فعلاً از متن استفاده می‌کنیم) -->
             <a href="#" class="group bg-slate-50 hover:bg-white border border-slate-100 hover:border-blue-200 rounded-2xl p-6 flex flex-col items-center justify-center transition-all duration-300 hover:shadow-lg">
                 <div class="h-16 mb-3 flex items-center justify-center w-full">
-                    <div class="text-2xl font-black text-slate-400 group-hover:text-blue-600 transition">T</div>
+                    <img src="{{ asset('images/tigard.png') }}" alt="Mazda" class="max-h-full max-w-full object-contain opacity-60 group-hover:opacity-100 group-hover:scale-110 transition-all duration-300">
                 </div>
                 <span class="text-sm font-bold text-slate-600 group-hover:text-blue-600 transition">تیگارد موتور</span>
             </a>
@@ -130,7 +130,7 @@
             <!-- 16. Nebka (عکسی برای این برند در پوشه نیست) -->
             <a href="#" class="group bg-slate-50 hover:bg-white border border-slate-100 hover:border-blue-200 rounded-2xl p-6 flex flex-col items-center justify-center transition-all duration-300 hover:shadow-lg">
                 <div class="h-16 mb-3 flex items-center justify-center w-full">
-                    <div class="text-2xl font-black text-slate-400 group-hover:text-blue-600 transition">N</div>
+                    <img src="{{ asset('images/nebka.webp') }}" alt="Mazda" class="max-h-full max-w-full object-contain opacity-60 group-hover:opacity-100 group-hover:scale-110 transition-all duration-300">
                 </div>
                 <span class="text-sm font-bold text-slate-600 group-hover:text-blue-600 transition">نبکا</span>
             </a>
@@ -138,7 +138,7 @@
             <!-- 17. Skywell (عکسی برای این برند در پوشه نیست) -->
             <a href="#" class="group bg-slate-50 hover:bg-white border border-slate-100 hover:border-blue-200 rounded-2xl p-6 flex flex-col items-center justify-center transition-all duration-300 hover:shadow-lg">
                 <div class="h-16 mb-3 flex items-center justify-center w-full">
-                    <div class="text-2xl font-black text-slate-400 group-hover:text-blue-600 transition">S</div>
+                    <img src="{{ asset('images/skywel.webp') }}" alt="Mazda" class="max-h-full max-w-full object-contain opacity-60 group-hover:opacity-100 group-hover:scale-110 transition-all duration-300">
                 </div>
                 <span class="text-sm font-bold text-slate-600 group-hover:text-blue-600 transition">اسکای ول</span>
             </a>
@@ -146,7 +146,7 @@
             <!-- 18. BYD -->
             <a href="#" class="group bg-slate-50 hover:bg-white border border-slate-100 hover:border-blue-200 rounded-2xl p-6 flex flex-col items-center justify-center transition-all duration-300 hover:shadow-lg">
                 <div class="h-16 mb-3 flex items-center justify-center w-full">
-                    <img src="{{ asset('images/byd.webp') }}" alt="BYD" class="max-h-full max-w-full object-contain opacity-60 group-hover:opacity-100 group-hover:scale-110 transition-all duration-300">
+                    <img src="{{ asset('images/byd.jpg') }}" alt="BYD" class="max-h-full max-w-full object-contain opacity-60 group-hover:opacity-100 group-hover:scale-110 transition-all duration-300">
                 </div>
                 <span class="text-sm font-bold text-slate-600 group-hover:text-blue-600 transition">بی وای دی</span>
             </a>
