@@ -46,7 +46,13 @@
                             پشتیبانی: <a href="tel:01191001252" class="text-blue-600 font-bold hover:underline" dir="ltr">۰۱۱-۹۱۰۰۱۲۵۲</a>
                         </p>
                         <p class="text-slate-500 font-medium leading-relaxed text-sm">
-                            فروش: <a href="tel:01191001050" class="text-blue-600 font-bold hover:underline" dir="ltr">۰۱۱-۹۱۰۰۱۰۵۰</a>
+                            فروش خودرو : <a href="tel:01191001050" class="text-blue-600 font-bold hover:underline" dir="ltr">۰۱۱-۹۱۰۰۱۰۵۰</a>
+                        </p>
+                        <p class="text-slate-500 font-medium leading-relaxed text-sm">
+                            فروش قطعات : <a href="tel:01191001050" class="text-blue-600 font-bold hover:underline" dir="ltr">۰۱۱-۹۱۰۰۱۰۵۰</a>
+                        </p>
+                        <p class="text-slate-500 font-medium leading-relaxed text-sm">
+                            پذیرش: <a href="tel:01191001050" class="text-blue-600 font-bold hover:underline" dir="ltr">۰۱۱-۹۱۰۰۱۰۵۰</a>
                         </p>
                     </div>
                 </div>

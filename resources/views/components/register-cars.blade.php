@@ -53,7 +53,7 @@
             </a>
 
             <!-- کارت ۳: FMC -->
-            <a href="https://fmc.navakhodro.com/" target="_blank" class="group relative h-64 rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 cursor-pointer">
+            <a href="#" target="_blank" class="group relative h-64 rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 cursor-pointer">
                 <img src="{{ asset('images/fmc.jpg') }}" alt="ثبت نام FMC" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
                 <div class="absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/40 to-transparent"></div>
                 <div class="absolute inset-0 p-6 flex flex-col justify-end">

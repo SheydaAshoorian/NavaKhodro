@@ -3,6 +3,8 @@
 @section('title', 'لیست سفارشات | نواسرویس')
 
 @section('content')
+    <x-hero />
+
     <div class="max-w-[1000px] mx-auto px-4 md:px-8 py-10">
 
         <div class="flex items-center justify-between mb-8">

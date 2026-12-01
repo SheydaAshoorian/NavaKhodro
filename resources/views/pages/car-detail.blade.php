@@ -3,6 +3,8 @@
 @section('title', 'جزئیات خودرو | نواخودرو')
 
 @section('content')
+    <x-hero />
+
     <div class="max-w-[1300px] mx-auto px-4 md:px-8 py-6">
 
         <!-- بردکرامب (مسیر صفحه) -->
@@ -21,18 +23,18 @@
             <div class="w-full lg:w-[500px] flex-shrink-0 flex flex-col gap-4">
                 <!-- تصویر اصلی -->
                 <div class="bg-slate-50 rounded-2xl flex items-center justify-center p-8 relative h-[350px]">
-                    <img src="{{ asset('images/cars/mvm-x55.jpg') }}" class="w-full h-full object-contain" alt="MVM X55 Pro">
+                    <img src="{{ asset('images/x55.webp') }}" class="w-full h-full object-contain" alt="MVM X55 Pro">
                 </div>
                 <!-- تصاویر کوچک -->
                 <div class="flex gap-3 overflow-x-auto">
                     <button class="w-20 h-20 border-2 border-blue-500 rounded-xl p-1 bg-white flex-shrink-0">
-                        <img src="{{ asset('images/cars/mvm-x55.jpg') }}" class="w-full h-full object-contain" alt="MVM X55 Pro 1">
+                        <img src="{{ asset('images/x55.webp') }}" class="w-full h-full object-contain" alt="MVM X55 Pro 1">
                     </button>
                     <button class="w-20 h-20 border border-slate-200 rounded-xl p-1 bg-white hover:border-blue-300 transition-colors flex-shrink-0">
-                        <img src="{{ asset('images/cars/mvm-x55-2.jpg') }}" class="w-full h-full object-contain" alt="MVM X55 Pro 2">
+                        <img src="{{ asset('images/x55.webp') }}" class="w-full h-full object-contain" alt="MVM X55 Pro 2">
                     </button>
                     <button class="w-20 h-20 border border-slate-200 rounded-xl p-1 bg-white hover:border-blue-300 transition-colors flex-shrink-0">
-                        <img src="{{ asset('images/cars/mvm-x55-3.jpg') }}" class="w-full h-full object-contain" alt="MVM X55 Pro 3">
+                        <img src="{{ asset('images/x55.webp') }}" class="w-full h-full object-contain" alt="MVM X55 Pro 3">
                     </button>
                 </div>
             </div>

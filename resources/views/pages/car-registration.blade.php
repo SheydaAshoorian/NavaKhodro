@@ -3,6 +3,8 @@
 @section('title', 'ثبت نام خودرو | نواخودرو')
 
 @section('content')
+    <x-hero />
+
     <div class="max-w-[1000px] mx-auto px-4 md:px-8 py-10">
 
         <!-- بردکرامب (مسیر صفحه) -->
@@ -19,7 +21,7 @@
             <!-- تصویر و توضیحات (سمت چپ) -->
             <div class="w-full lg:w-1/2 flex flex-col">
                 <div class="relative rounded-2xl overflow-hidden shadow-lg mb-6">
-                    <img src="{{ asset('images/cars/mvm-x77.jpg') }}" class="w-full h-[300px] object-cover" alt="MVM X77">
+                    <img src="{{ asset('images/x55.webp') }}" class="w-full h-[300px] object-cover" alt="MVM X77">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
                     <div class="absolute bottom-4 right-4">
                         <span class="text-white text-xl font-black bg-black/40 backdrop-blur-sm px-3 py-1 rounded-lg">MVM X77</span>

@@ -48,7 +48,7 @@
             <!-- برند ۴ -->
             <a href="{{ route('brand-products', ['brand' => 'KMC']) }}" class="bg-slate-50 rounded-2xl border border-slate-200 p-6 flex flex-col items-center justify-center hover:shadow-md hover:border-blue-300 hover:bg-white transition-all group">
                 <span class="text-4xl mb-3 group-hover:scale-110 transition-transform">
-                    <img src="{{asset('images/fonix.png')}}" />
+                    <img src="{{asset('images/kmc.jpg')}}" />
                 </span>
                 <span class="text-sm font-bold text-slate-700">کرمان موتور (KMC)</span>
             </a>
@@ -62,7 +62,7 @@
             <!-- برند ۶ -->
             <a href="{{ route('brand-products', ['brand' => 'BMW']) }}" class="bg-slate-50 rounded-2xl border border-slate-200 p-6 flex flex-col items-center justify-center hover:shadow-md hover:border-blue-300 hover:bg-white transition-all group">
                 <span class="text-4xl mb-3 group-hover:scale-110 transition-transform">
-                        <img src="{{asset('images/hyundai.webp')}}" />
+                        <img src="{{asset('images/bmw-logo-min.jpg')}}" />
                 </span>
                 <span class="text-sm font-bold text-slate-700">بی ام و (BMW)</span>
             </a>
