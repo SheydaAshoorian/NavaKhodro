@@ -1,0 +1,18 @@
+{
+    "sourceFile": "resources/views/pages/car-sell.blade.php",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 0,
+            "patches": [
+                {
+                    "date": 1796209348273,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                }
+            ],
+            "date": 1796209348273,
+            "name": "Commit-0",
+            "content": "@extends('layouts.app')\n\n@section('title', 'فروشگاه قطعات و اکسسوری خودرو | نواسرویس')\n\n@section('content')\n    <!-- بنر (Hero) -->\n    <x-hero />\n    <div class=\"max-w-[1300px] mx-auto px-4 md:px-8 py-6\">\n        <x-car-brands />\n\n\n    </div>\n@endsection\n"
+        }
+    ]
+}

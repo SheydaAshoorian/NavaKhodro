@@ -8,7 +8,8 @@
         <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
 
             <!-- 1. MVM -->
-            <a href="{{ route('modirankhodro') }}" class="group bg-slate-50 hover:bg-white border border-slate-100 hover:border-blue-200 rounded-2xl p-6 flex flex-col items-center justify-center transition-all duration-300 hover:shadow-lg">
+            
+            <a href="cars-list.html" class="bg-slate-50 rounded-2xl border border-slate-200 p-6 flex flex-col items-center justify-center hover:shadow-md hover:border-blue-300 hover:bg-white transition-all group">
                 <div class="h-16 mb-3 flex items-center justify-center w-full">
                     <img src="{{ asset('images/modiran.webp') }}" alt="MVM" class="max-h-full max-w-full object-contain opacity-60 group-hover:opacity-100 group-hover:scale-110 transition-all duration-300">
                 </div>
